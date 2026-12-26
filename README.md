@@ -1,22 +1,78 @@
-## Hola, Soy Belén Ferreira👋
+# Hi, I'm Belén Ferreira! 👋
 
-# ✨ Sobre mí:
-Apasionada por la programación, mi enfoque principal está en el desarrollo frontend, como amante de la tecnología estoy constantemente en busca de nuevos desafíos que me permitan crecer y evolucionar en el ámbito del desarrollo web.<br/>
-<br/>
-🚀 Pregúntame cualquier cosa, estaré encantada de ayudarte.<br>
-📚 Aprendizaje actual: Actualmente me encuentro enfocandome en React y aprendiendo Next.js.<br>
-🔍 Mi especialidad: Crar paginas webs asegurandome de reflejar la personalidad y estética de mis clientes.<br>
-🌟 Contacto : belenferreirajobs@gmail.com
+### Frontend Developer | React | JavaScript
 
-# 💻 Tecnologías:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Styled-Components](https://img.shields.io/badge/styled--components-%23DB7093.svg?style=for-the-badge&logo=styled-components&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white)
+I'm a Frontend Developer from Argentina with experience building and customizing websites, creating responsive interfaces, and working with clients to bring their ideas to life.
 
-# 🗊 Estadísticas de GitHub:
+I have professional experience working with web templates, adapting visual identities, and improving user experiences. I'm also expanding my skills into backend development with Python and Flask.
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ferreirabelen&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+🌐 **Portfolio:** [portfolio2026-belenferreira.netlify.app](https://portfolio2026-belenferreira.netlify.app/)
 
------
-## Contacto:
-<a href="https://www.linkedin.com/in/belenferreira21/">![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=LinkedIn&logoColor=white)</a> <a href="mailto:belenferreirajobs@gmail.com">![Email](https://img.shields.io/badge/Email-D14836.svg?style=for-the-badge&logo=Gmail&logoColor=white)</a>
+---
 
-------
+### 💻 Experience
+
+- **Web Developer — Luxury Presence** (Sep 2023 – Jul 2025)  
+  Customized websites for real estate clients, adapting layouts, colors, typography, and images to match their brand identities.
+
+- **Frontend Developer — Freelance**  
+  Developed websites and landing pages for independent projects and clients, using React and modern frontend technologies.
+
+---
+
+### 🚀 Featured Projects
+
+- **[Everlink](https://everlinkproject.netlify.app/)**  
+  A fullstack web application built with React, Flask, and SQLite, focused on music discovery and friendship bracelet inspiration.
+
+- **[Altavista Media](https://www.altavistamedia.com.ar/)**  
+  A website developed with React for a digital media business.
+
+- **[BA Media](https://bamedia.netlify.app/)**  
+  A freelance landing page developed with React and Styled Components.
+
+- **[Congreso FIRA](https://congresofira2026.com.ar/)**  
+  Website and visual identity development for a real estate event.
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Styled Components](https://img.shields.io/badge/Styled--Components-DB7093?style=flat-square&logo=styled-components&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+**Backend & Databases**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+
+---
+
+### 🎓 Education
+
+- **University Degree in Web Development — UNER** (2026 – 2027, in progress)
+- **Certified Tech Developer — Digital House** (2021 – 2023)
+- **React Course — Coderhouse** (2022)
+
+---
+
+### 📫 Let's Connect!
+
+- [Portfolio](https://portfolio2026-belenferreira.netlify.app/)
+- [LinkedIn](https://www.linkedin.com/in/belenferreira21/)
+- [GitHub](https://github.com/ferreirabelen)
+- [Email](mailto:belenferreirajobs@gmail.com)
