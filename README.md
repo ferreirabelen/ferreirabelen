@@ -74,5 +74,4 @@ I have professional experience working with web templates, adapting visual ident
 
 - [Portfolio](https://portfolio2026-belenferreira.netlify.app/)
 - [LinkedIn](https://www.linkedin.com/in/belenferreira21/)
-- [GitHub](https://github.com/ferreirabelen)
 - [Email](mailto:belenferreirajobs@gmail.com)
